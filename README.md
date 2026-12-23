@@ -220,3 +220,7 @@ Automated integration checks run on every push to `main` via GitHub Actions (`.g
 
 ## 📄 License
 Distributed under the MIT License.
+
+## Maintenance
+
+See the [project guide](docs/PROJECT_STATUS.md) for architecture, deployment checks, troubleshooting and the next validation step. Run `make help` for local commands.
